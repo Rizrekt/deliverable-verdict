@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+prompts/
+gem.py
+artifacts/
+*.pyc
+SUBMIT-PREP.md
+FINAL-CHECKLIST-*.md
